@@ -9,7 +9,6 @@ Python 3.10 o superior: Es el lenguaje de programación en el que está construi
 [!NOTE] ¡Importante al instalar Python!
 Si lo instalas, asegúrate de marcar la opción Add Python.exe to PATH durante la instalación. Esto ayuda a tu computadora a encontrar Python fácilmente.
 
-Git: Una herramienta para descargar proyectos de internet desde plataformas como GitHub.
 Visual Studio Code (VS Code): Un editor de código muy popular que usaremos como tu "estación de control" para escribir comandos y ejecutar la aplicación.
 3. Pasos para Poner el Proyecto en Marcha
 Una vez que tengas los programas anteriores listos, sigue estas instrucciones en la terminal de Visual Studio Code.
