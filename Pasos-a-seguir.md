@@ -1,15 +1,4 @@
-¡Absolutamente! Darle un formato excelente en la Wiki hará que se vea muy profesional y sea aún más fácil de leer y entender. Vamos a usar algunas características de Markdown para hacerlo visualmente atractivo y claro.
-
-Me enfocaré en:
-
-Encabezados bien definidos (#, ##, ###).
-Listas claras y numeradas.
-Bloques de código resaltados.
-"Alertas" o "Admonitions" (característica de GitHub Flavored Markdown) para notas importantes y advertencias, que resaltan mucho visualmente.
-Énfasis en texto (negritas).
-Aquí tienes la versión con formato mejorado para tu Wiki:
-
-✨ Buscador de Pokémon - Guía de Inicio Rápido ✨
+### ✨ Buscador de Pokémon - Guía de Inicio Rápido ✨
 1. ¿Qué es este Proyecto?
 Una aplicación web interactiva que te permite buscar información detallada de cualquier Pokémon (como su ID, tipo, altura, peso, habilidades y hasta su imagen). Utiliza una base de datos pública y gratuita llamada PokeAPI para obtener todos los datos.
 
