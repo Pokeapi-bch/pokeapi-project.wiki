@@ -39,9 +39,8 @@ Bash
 git clone https://github.com/Pokeapi-bch/pokeapi-project.git
 Entra a la carpeta del proyecto: Una vez que termine la descarga, una nueva carpeta llamada pokeapi-project aparecerá en la ubicación que elegiste. Entra a ella con:
 
-Bash
 
-cd pokeapi-project
+`cd pokeapi-project`
 Abre el proyecto en VS Code:
 
 Ve al menú superior de VS Code, File > Open Folder...
@@ -52,24 +51,23 @@ Las aplicaciones de Python suelen usar un entorno virtual (una "caja" limpia y e
 
 Crea el entorno virtual: En la terminal de VS Code (asegúrate de estar dentro de la carpeta pokeapi-project), copia y pega:
 
-Bash
 
-python -m venv venv
+
+`python -m venv venv`
 (Presiona Enter. Esto creará la carpeta venv.)
 
 Activa el entorno virtual: Copia y pega este comando y presiona Enter.
 
-Bash
 
-.\venv\Scripts\activate
+
+`.\venv\Scripts\activate`
 [!TIP] ¡Fíjate en el (venv)!
 Si la activación fue exitosa, verás (venv) al inicio de la línea de comandos. Esto significa que tu "caja especial" está activa.
 
 Instala las "dependencias" del proyecto: Las dependencias son las librerías que el proyecto necesita para funcionar. Están listadas en requirements.txt.
 
-Bash
 
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 (Presiona Enter. Este paso puede tardar un poco mientras descarga e instala las librerías.)
 
 3.3. ¡Inicia la Aplicación!
@@ -79,9 +77,9 @@ Asegúrate de que tu entorno virtual esté activo (debes ver (venv) en tu termin
 
 Inicia el servidor web de la aplicación: Copia y pega este comando y presiona Enter.
 
-Bash
 
-uvicorn main:app --reload
+
+`uvicorn main:app --reload`
 Verás unos mensajes. Busca una línea que diga: Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit).
 ¡Eso significa que la aplicación está funcionando en tu computadora!
 Abre la aplicación en tu navegador web:
